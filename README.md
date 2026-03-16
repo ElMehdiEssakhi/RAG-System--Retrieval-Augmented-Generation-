@@ -35,7 +35,6 @@ rag-project/
 │
 ├── data/                  # PDF files
 ├── store/                    # Vector database (Chroma)
-├── main.py                # Main pipeline
 ├── RAG.ipynb                # NoteBook
 ├── .env                   # API keys
 ├── pyproject.toml         # uv dependencies
